@@ -11,28 +11,32 @@
  */
 
 export const client = {
-  name: 'Terralux Tile Studio',
-  email: 'hello@terraluxtiles.example',
-  phoneForTel: '512-555-0184',
-  phoneFormatted: '(512) 555-0184',
+  name: 'PRIMESTONE',
+  email: 'info@primestone.lk',
+  phoneForTel: '+94712783296',
+  phoneFormatted: '+94 71 278 3296',
+  /** Optional second contact number. Shown in Footer and Contact page
+   *  alongside the primary. Set to an empty string to hide it. */
+  phoneSecondaryForTel: '+94718181423',
+  phoneSecondaryFormatted: '+94 71 818 1423',
   /** Industry credential shown in header/footer as a trust signal.
    *  Set to an empty string to hide it. */
   license: 'ISO 13006 Certified',
   address: {
-    lineOne: '417 Stonebridge Avenue',
-    lineTwo: 'Showroom Suite 2',
-    city: 'Austin',
-    state: 'TX',
-    zip: '78704',
-    country: 'US',
-    mapLink: 'https://maps.app.goo.gl/example-terralux',
+    lineOne: '',
+    lineTwo: '',
+    city: 'Horana',
+    state: 'Western Province',
+    zip: '',
+    country: 'LK',
+    mapLink: 'https://maps.app.goo.gl/ViCyENa3eHPDB7yy7',
   },
   socials: {
-    facebook: 'https://www.facebook.com/terraluxtiles',
-    instagram: 'https://www.instagram.com/terraluxtiles',
-    google: 'https://www.google.com/maps/place/terralux',
+    facebook: 'https://www.facebook.com/primestone',
+    instagram: 'https://www.instagram.com/primestone',
+    google: 'https://maps.app.goo.gl/ViCyENa3eHPDB7yy7',
   },
-  domain: 'https://www.terraluxtiles.example',
+  domain: 'https://primestone.lk',
 } as const;
 
 export type Client = typeof client;

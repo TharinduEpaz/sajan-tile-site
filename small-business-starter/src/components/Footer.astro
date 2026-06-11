@@ -81,6 +81,13 @@ const navCols = [
               {client.phoneFormatted}
             </a>
           </li>
+          {client.phoneSecondaryForTel && (
+            <li>
+              <a href={`tel:${client.phoneSecondaryForTel}`} class="transition-colors hover:text-white">
+                {client.phoneSecondaryFormatted}
+              </a>
+            </li>
+          )}
           <li>
             <a href={`mailto:${client.email}`} class="transition-colors hover:text-white">
               {client.email}

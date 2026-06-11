@@ -14,12 +14,12 @@
 
 export const brand = {
   // ── Site Identity ──────────────────────────────────────────────────────────
-  name: 'Terralux Tile Studio',
+  name: 'PRIMESTONE',
   tagline: 'Floors that tell your story.',
   description:
-    'Premium European porcelain, marble, and stone tiles for discerning homes and commercial spaces. Design consultation, full-range showroom, and nationwide delivery.',
-  url: 'https://www.terraluxtiles.example',
-  locale: 'en_US',
+    'Premium porcelain, marble, and stone tiles for discerning homes and commercial spaces. Design consultation, full-range showroom, and island-wide delivery across Sri Lanka.',
+  url: 'https://primestone.lk',
+  locale: 'en_LK',
 
   // ── Fonts ──────────────────────────────────────────────────────────────────
   // To swap fonts: change the `name` values here AND update astro.config.mjs

@@ -94,6 +94,11 @@ import { client } from '../../data/client';
           <a href={`tel:${client.phoneForTel}`} class="mt-1 block text-primary-light font-medium transition-colors hover:text-primary">
             {client.phoneFormatted}
           </a>
+          {client.phoneSecondaryForTel && (
+            <a href={`tel:${client.phoneSecondaryForTel}`} class="mt-1 block text-primary-light font-medium transition-colors hover:text-primary">
+              {client.phoneSecondaryFormatted}
+            </a>
+          )}
         </div>
 
         <div>
